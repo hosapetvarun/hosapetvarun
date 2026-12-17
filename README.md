@@ -1,6 +1,6 @@
 # Hi, I'm Varun R H 👋
 
-🎓 Computer Science Engineering Graduate (2026)  
+🎓B.E. in Computer Science Engineering (2026) 
 💻 Interested in Software Testing, Java Development, and Automation Testing.
 
 ## Technical Skills
