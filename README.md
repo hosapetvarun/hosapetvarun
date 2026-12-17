@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Varun R H 👋
 
-<!--
-**hosapetvarun/hosapetvarun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Graduate (2026)  
+💻 Interested in Software Testing, Java Development, and Automation Testing.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Java, JavaScript, C
+- **Testing:** Manual Testing, Functional Testing, Regression Testing, Test Case Design
+- **Database:** MySQL, SQL
+- **Web Technologies:** HTML, CSS, React.js
+- **Tools:** Git, GitHub, VS Code, Postman
+
+## Projects
+
+- **Hospital Management System** – Web application with MySQL database integration.
+- **GARS Robotics Website** – Responsive company website with backend form handling.
+- **STAY HUB** – Hotel booking application.
+- **Discover Mysore** – Tourism website.
+
+## Currently Learning
+
+- Software Testing Fundamentals
+- Automation Testing with Selenium and Java
+- SQL and API Testing
+
+## Connect with Me
+
+- **Email:** hosapetvarun@gmail.com
+- **GitHub:** https://github.com/hosapetvarun
